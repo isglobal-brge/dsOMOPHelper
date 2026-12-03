@@ -1,5 +1,11 @@
 # dsOMOPHelper
 
+> **Deprecated — no longer maintained.** `dsOMOPHelper` was written for dsOMOPClient 1.x. The workflows it
+> offered (building analysis tables from several OMOP tables, browsing catalogues, choosing columns) are now part of
+> **[dsOMOPClient](https://github.com/isglobal-brge/dsOMOPClient) 2.10 and later**: recipes (`omop_recipe()`,
+> `recipe_execute()`), `ds.omop.tables()` and the analysis catalogue. Start with the tutorial book at
+> https://isglobal-brge.github.io/dsOMOPClient/. This repository is kept for reference only.
+
 ## Introduction
 
 <img src="man/figures/dsomophelper_logo.png" align="left" width="110" style="margin-right: 10px;" />
